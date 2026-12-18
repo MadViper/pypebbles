@@ -3,8 +3,8 @@
 Open maintenance items. Verify before acting.
 
 ## Dependencies
-- [ ] Other outdated top-level packages: apexcodexpy 0.8.6->0.9.2, bcrypt 5.0.0->5.1.0, httpx2 2.16.2->2.18.1, pytest-apex 0.2.3->0.4.2.
-- [ ] 6 outdated top-level packages in total (`poetry show --outdated --top-level`).
+- [ ] Other outdated top-level packages: bcrypt 5.0.0->5.1.0, httpx2 2.16.2->2.18.1, pytest-apex 0.2.3->0.4.2.
+- [ ] 5 outdated top-level packages in total (`poetry show --outdated --top-level`).
 
 ## Quality
 - [ ] vulture (80% confidence) reports 2 possibly unused definitions.
