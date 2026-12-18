@@ -82,14 +82,14 @@ typer = "*"
 
 [[package]]
 name = "approval-utilities"
-version = "20.0.1"
+version = "21.1.3"
 description = "Utilities for your production code that work well with approvaltests"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "approval_utilities-20.0.1-py3-none-any.whl", hash = "sha256:f7106fc03c8933c7ffbd7e4e28b03f7f738f0900a6e74beab10b43890e6a7a57"},
-    {file = "approval_utilities-20.0.1.tar.gz", hash = "sha256:32c5db3059636b121b20888a0656db473a6c2c820dc3e26ea5b7864173c2809a"},
+    {file = "approval_utilities-21.1.3-py3-none-any.whl", hash = "sha256:ac7ba41560aa074ad7601e18e989a01b63d23b5e352bb3f768ea55dffdd25856"},
+    {file = "approval_utilities-21.1.3.tar.gz", hash = "sha256:b07215c5807793687645b9fbc95b1eb49749a696ba2c8824d707d5c49ca09ece"},
 ]
 
 [package.dependencies]
@@ -97,19 +97,19 @@ typing_extensions = ">=4.16.0"
 
 [[package]]
 name = "approvaltests"
-version = "20.0.1"
+version = "21.1.3"
 description = "Assertion/verification library to aid testing"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "approvaltests-20.0.1-py3-none-any.whl", hash = "sha256:d1c771b1a6b2dad4b66f3930249e1afc05d3bc842e87e7c62ea6c3decbe601f8"},
-    {file = "approvaltests-20.0.1.tar.gz", hash = "sha256:55f6e66a06bf0e2d5ddf3a8b40181a4c82dedf766d193adbf9c19cdb74992ce9"},
+    {file = "approvaltests-21.1.3-py3-none-any.whl", hash = "sha256:41793670c26623fab79fec38db30b4e0a7082992ee9fa9dda622c50bb1d0f8fb"},
+    {file = "approvaltests-21.1.3.tar.gz", hash = "sha256:de01c64d87c835087ebe5c5ee93d8ac083c26e923e6916d0d0b1a69587ee0afc"},
 ]
 
 [package.dependencies]
 allpairspy = ">=2.1.0"
-approval_utilities = "20.0.1"
+approval_utilities = "21.1.3"
 beautifulsoup4 = ">=4.9.0"
 empty-files = ">=0.0.3"
 mock = ">=5.1.0"
