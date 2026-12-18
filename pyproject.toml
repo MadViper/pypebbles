@@ -1,6 +1,6 @@
 [project]
 name = "pypebbles"
-version = "0.5.2"
+version = "0.0.0"
 description = "Python Pebbles"
 readme = "README.md"
 authors = [
@@ -18,7 +18,7 @@ pyjwt = "*"
 python-dotenv = "*"
 
 [tool.poetry.group.dev.dependencies]
-apexcodexpy = "0.10.*"
+apexcodexpy = "0.11.*"
 faker = "*"
 hypothesis = "*"
 pytest = "*"
