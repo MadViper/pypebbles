@@ -15,7 +15,7 @@ See `TODO.md` for the open audit findings and the apexcodexpy `docs/standards/` 
 
 ## Commands (Windows, venv at `.venv`)
 ```
-python -m pytest tests -q      # 120 tests, ~3s
+python -m pytest tests -q
 python -m ruff check .
 python -m mypy .
 ```
@@ -34,7 +34,7 @@ python -m mypy .
 - Keep changes minimal and surgical; do not rename modules without checking imports across `tests/`.
 
 ## Audit snapshot (2026-12-18)
-- ~1383 source lines; 23 test files; baseline: 120 passed in 3.39s.
+- ~1383 source lines. Test counts are not recorded here (they change with every test PR); run `codex test unit --ai` for the current result.
 - Open findings are listed in `TODO.md`.
 
 <!-- apex-standards:start (managed by codex sync, do not edit) -->
