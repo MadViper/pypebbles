@@ -13,7 +13,7 @@ Small shared Python library used by services: an HTTP client abstraction (`http/
 
 - `pypebbles.http`: request/response/URL builders, hooks and drivers (httpx, echo, pre-set) for talking to external HTTP APIs and faking them in tests.
 - `pypebbles.security`: JWT and password-hashing helpers.
-- `pypebbles.sync`: stage-based synchronization (selectors, committers, observers) used by sync services such as `delivery`.
+- `pypebbles.sync`: stage-based synchronization (selectors, committers, observers) used by sync services.
 - `pypebbles.runtime`: `Environment`, which injects environment variables into configuration.
 - `pypebbles.amount`, `pypebbles.fluent`: small value and fluent-builder helpers.
 

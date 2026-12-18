@@ -22,7 +22,7 @@ python -m mypy .
 
 ## Conventions and gotchas
 - Imports `jwt` and `dotenv` without declaring them correctly; `pyproject.toml` lists `pyjwt` and `python-dotenv` but deptry flags them.
-- Used by delivery and others as the sync/env layer.
+- Used by services as the sync/env layer.
 - Built on `apexdevkit` (and `pypebbles` where used); tests use pytest with approvaltests (`approve` flow) for snapshots.
 - CI workflows here are hand-written.
 - Lint and typing are strict (ruff + mypy); run both before finishing a change.
