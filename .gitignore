@@ -219,3 +219,6 @@ __marimo__/
 
 # JetBrains
 .idea/
+
+# approvaltests scratch
+.approval_tests_temp/
