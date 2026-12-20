@@ -29,7 +29,7 @@ python -m mypy .
 - Lint and typing are strict (ruff + mypy); run both before finishing a change.
 
 ## Rules for this repo
-- Do not push, open PRs or merge unless the user asks in that message; merging to `main` does not release. Never bump the version or publish without explicit approval.
+- Merging to `main` does not release. Never bump the version or publish without explicit approval.
 - Never print or commit `.env`, `*_token.txt`, `*.sqlite` or `app.log` files; they are local and gitignored.
 - Keep changes minimal and surgical; do not rename modules without checking imports across `tests/`.
 
