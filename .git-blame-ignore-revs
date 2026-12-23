@@ -1,0 +1,8 @@
+# Commits that only change formatting, skipped by git blame.
+# GitHub reads this file by itself. Locally run once:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+# For the line-ending commit below this is only partial (git cannot match every
+# line when each one differs by a CR), so locally also use `git blame -w`.
+
+# Convert text files to LF line endings (#51)
+931ad15e9dc0f8b6fdaa8571a14b5b62f5a34a61
