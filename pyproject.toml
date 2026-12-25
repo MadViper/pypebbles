@@ -21,7 +21,7 @@ python-dotenv = "*"
 apexcodexpy = "0.15.*"
 hypothesis = "*"
 pytest = "*"
-pytest-apex = "0.4.*"
+pytest-apex = "0.5.*"
 pytest-recording = "*"
 
 [tool.ruff]

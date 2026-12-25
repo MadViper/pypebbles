@@ -1568,14 +1568,14 @@ dev = ["argcomplete", "asynctest ; python_version < \"3.11\"", "attrs (>=23.1)",
 
 [[package]]
 name = "pytest-apex"
-version = "0.4.3"
+version = "0.5.0"
 description = "Shared pytest fixtures"
 optional = false
 python-versions = "<4,>=3.13"
 groups = ["dev"]
 files = [
-    {file = "pytest_apex-0.4.3-py3-none-any.whl", hash = "sha256:fcb23aedc22b98928ade6aab003da554788b4bfa00e7707d1a381edcf8257c70"},
-    {file = "pytest_apex-0.4.3.tar.gz", hash = "sha256:5ca5212ce0442da7630e009f9ad5db37884c077f81679338ab4ff730836b7af8"},
+    {file = "pytest_apex-0.5.0-py3-none-any.whl", hash = "sha256:3e12d3153a3eab5620c4a04370fe2753a75c5f7b6c836e4d3bfa96db4a6e9975"},
+    {file = "pytest_apex-0.5.0.tar.gz", hash = "sha256:9d15e7870fa186ca7f6009d316d231a1894d30b3052c7a5acfbd49059dcb5810"},
 ]
 
 [package.dependencies]
@@ -1587,6 +1587,9 @@ pytest-approvaltests = "*"
 pytest-cov = "*"
 pytest-env = "*"
 pytest-sugar = "*"
+
+[package.extras]
+endpoints = ["fastapi", "httpx2", "starlette"]
 
 [[package]]
 name = "pytest-approvaltests"
@@ -2266,4 +2269,4 @@ dev = ["pytest", "setuptools"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.13,<4"
-content-hash = "ddfcb509001cd9f35f1f9450381ae791a4c0ac79d8087e9cc5fd735e1b6f192e"
+content-hash = "55afa133f2d345ea0cfea4fd7500166be33f07fa8db46f5e71fd6188802c64e4"
