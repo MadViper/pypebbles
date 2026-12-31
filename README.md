@@ -19,9 +19,10 @@ Small shared Python library used by services: an HTTP client abstraction (`http/
 
 ## Development
 ```
-python -m pytest tests -q
-python -m ruff check .
-python -m mypy .
+uv sync
+uv run codex lint
+uv run codex test unit
+uv run codex fix
 ```
 
 ## More

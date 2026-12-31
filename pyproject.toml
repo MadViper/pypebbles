@@ -1,28 +1,25 @@
+[build-system]
+build-backend = "uv_build"
+requires = [ "uv-build>=0.14,<0.15" ]
+
 [project]
 name = "pypebbles"
 version = "0.0.0"
 description = "Python Pebbles"
 readme = "README.md"
+license-files = [ "LICENSE" ]
 authors = [
     { name = "Mike Pebbles", email = "mq.pebbles@gmail.com" },
 ]
 requires-python = ">=3.13,<4"
-dynamic = [
-    "dependencies",
-]
+dependencies = [ "bcrypt", "httpx2", "pyjwt", "python-dotenv" ]
 
-[tool.poetry.dependencies]
-bcrypt = "*"
-httpx2 = "*"
-pyjwt = "*"
-python-dotenv = "*"
+[dependency-groups]
+dev = [ "apexcodexpy==0.16.*", "hypothesis", "pytest", "pytest-apex==0.5.*", "pytest-recording" ]
 
-[tool.poetry.group.dev.dependencies]
-apexcodexpy = "0.15.*"
-hypothesis = "*"
-pytest = "*"
-pytest-apex = "0.5.*"
-pytest-recording = "*"
+[tool.uv.build-backend]
+module-name = "pypebbles"
+module-root = ""
 
 [tool.ruff]
 extend-exclude = [
@@ -73,12 +70,12 @@ extend_exclude = [
 ]
 
 [tool.mypy]
-strict = true
-pretty = true
-show_error_codes = true
 disable_error_code = [
     "import-untyped",
 ]
+strict = true
+pretty = true
+show_error_codes = true
 
 [tool.coverage.run]
 source = [

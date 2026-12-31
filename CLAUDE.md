@@ -15,9 +15,10 @@ See `TODO.md` for the open audit findings and the apexcodexpy `docs/standards/` 
 
 ## Commands (Windows, venv at `.venv`)
 ```
-python -m pytest tests -q
-python -m ruff check .
-python -m mypy .
+uv sync
+uv run codex lint --ai
+uv run codex test unit --ai
+uv run codex fix
 ```
 
 ## Conventions and gotchas
