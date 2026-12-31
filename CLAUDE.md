@@ -32,8 +32,8 @@ python -m mypy .
 - Never print or commit `.env`, `*_token.txt`, `*.sqlite` or `app.log` files; they are local and gitignored.
 - Keep changes minimal and surgical; do not rename modules without checking imports across `tests/`.
 
-## Audit snapshot (2026-12-18)
-- ~1383 source lines. Test counts are not recorded here (they change with every test PR); run `codex test unit --ai` for the current result.
+## Open findings
+- Test counts are not recorded here (they change with every test PR); run `codex test unit --ai` for the current result.
 - Open findings are listed in `TODO.md`.
 
 <!-- apex-standards:start (managed by codex sync, do not edit) -->
