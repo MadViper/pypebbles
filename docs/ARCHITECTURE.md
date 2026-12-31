@@ -14,7 +14,7 @@ _Derived from the code structure on 2026-12-18; check details against the source
 
 ## External dependencies
 
-- None itself; it provides the HTTP, security and sync building blocks other services use.
+- No external service. Packages: `bcrypt`, `httpx2`, `pyjwt` and `python-dotenv`.
 
 ## Persistence
 
@@ -23,8 +23,7 @@ _Derived from the code structure on 2026-12-18; check details against the source
 
 ## Testing
 
-- 23 tracked test files. Baseline 2026-12-18: 120 passed in 3.39s.
-- Approval (snapshot) tests keep OpenAPI schemas and responses stable; every approval chain must end in `.verify()`.
+- Unit tests in `tests/`, run with `codex test unit --ai`; HTTP calls are replayed from recordings (`pytest-recording`).
 
 ## Deployment
 
