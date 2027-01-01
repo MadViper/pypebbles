@@ -15,7 +15,7 @@ requires-python = ">=3.13,<4"
 dependencies = [ "bcrypt", "httpx2", "pyjwt", "python-dotenv" ]
 
 [dependency-groups]
-dev = [ "apexcodexpy==0.16.*", "hypothesis", "pytest", "pytest-apex==0.5.*", "pytest-recording" ]
+dev = [ "apexcodexpy==0.17.*", "hypothesis", "pytest", "pytest-apex==0.5.*", "pytest-recording" ]
 
 [tool.uv.build-backend]
 module-name = "pypebbles"
