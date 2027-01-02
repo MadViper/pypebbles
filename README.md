@@ -27,4 +27,3 @@ uv run codex fix
 
 ## More
 - `CLAUDE.md`: orientation for AI-assisted work in this repo.
-- `TODO.md`: open audit findings (security, dependencies, quality, documentation).

@@ -4,7 +4,7 @@ Architecture: see [ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 Small shared Python library used by services: an HTTP client abstraction (`http/` with an httpx driver, hooks, echo and pre-set drivers), JWT and password-hashing helpers (`security/`), sync stages (`sync/`: selectors, committers, observers), the `Environment` runtime used for env injection, and an `Amount` money type.
 
-See `TODO.md` for the open audit findings and the apexcodexpy `docs/standards/` for the shared standards.
+See the apexcodexpy `docs/standards/` for the shared standards.
 
 ## Layout
 - `pypebbles/http/`: request/response builders, hooks, httpx and echo drivers
@@ -35,7 +35,6 @@ uv run codex fix
 
 ## Open findings
 - Test counts are not recorded here (they change with every test PR); run `codex test unit --ai` for the current result.
-- Open findings are listed in `TODO.md`.
 
 <!-- apex-standards:start (managed by codex sync, do not edit) -->
 ## Shared rules
