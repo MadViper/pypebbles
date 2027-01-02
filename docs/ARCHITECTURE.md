@@ -19,7 +19,7 @@ _Derived from the code structure on 2026-12-18; check details against the source
 ## Persistence
 
 - No Alembic migrations in this repo.
-- Local development databases (`*.sqlite`, `web.db`) are gitignored except where noted in `TODO.md`.
+- Local development databases (`*.sqlite`, `web.db`) are gitignored.
 
 ## Testing
 
@@ -31,4 +31,4 @@ _Derived from the code structure on 2026-12-18; check details against the source
 
 ## See also
 
-- [CLAUDE.md](../CLAUDE.md) for working rules, [TODO.md](../TODO.md) for open findings, and `../../PROJECTS.md` for the system map.
+- [CLAUDE.md](../CLAUDE.md) for working rules, and `../../PROJECTS.md` for the system map.
